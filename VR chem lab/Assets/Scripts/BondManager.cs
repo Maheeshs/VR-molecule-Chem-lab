@@ -113,6 +113,7 @@ public class BondManager : MonoBehaviour
 
                 Debug.Log($"Exact bond formed: {molecule.name} ({molecule.formula})");
                 UIManager.Instance.MarkDiscovered(molecule);
+                AudioManager.Instance.PlayBondSound();
                 DestroyAtomsMatching(insideAtoms, molCounts);
                 return;
             }
@@ -151,11 +152,13 @@ public class BondManager : MonoBehaviour
             Debug.Log($"Subset bond formed: {bestMolecule.name} ({bestMolecule.formula}) using {bestMatchedAtomCount} atoms");
             Debug.Log($"Molecule counts used: {FormatCounts(bestMolCounts)}");
             UIManager.Instance.MarkDiscovered(bestMolecule);
+            AudioManager.Instance.PlayBondSound();
             DestroyAtomsMatching(insideAtoms, bestMolCounts);
             return;
         }
 
         Debug.Log("No valid molecule formed yet from atoms inside the bond area.");
+        AudioManager.Instance.PlayErrorSound();
     }
 
     // Destroy only the atoms from the provided list that match the required counts
