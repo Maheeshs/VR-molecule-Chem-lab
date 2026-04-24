@@ -12,7 +12,7 @@ public class MoleculeDatabase : ScriptableObject
         public string formula;
         public List<string> elements;
         public string bondType;
-        public GameObject prefab;
+        //public GameObject prefab;
     }
 
     public List<Molecule> molecules;

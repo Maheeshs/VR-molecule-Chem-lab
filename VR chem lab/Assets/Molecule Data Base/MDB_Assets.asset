@@ -20,28 +20,24 @@ MonoBehaviour:
     - H
     - O
     bondType: Covalent
-    prefab: {fileID: 0}
   - name: Hydrogen Gas
     formula: H2
     elements:
     - H
     - H
     bondType: Single Covalent
-    prefab: {fileID: 0}
   - name: Oxygen Gas
     formula: O2
     elements:
     - O
     - O
     bondType: Double Covalent
-    prefab: {fileID: 0}
   - name: Nitrogen Gas
     formula: N2
     elements:
     - N
     - N
     bondType: Triple Covalent
-    prefab: {fileID: 0}
   - name: Ammonia
     formula: NH3
     elements:
@@ -50,7 +46,6 @@ MonoBehaviour:
     - H
     - H
     bondType: Covalent
-    prefab: {fileID: 0}
   - name: Carbon Dioxide
     formula: CO2
     elements:
@@ -58,7 +53,6 @@ MonoBehaviour:
     - O
     - O
     bondType: Double Covalent
-    prefab: {fileID: 0}
   - name: Methane
     formula: CH4
     elements:
@@ -68,7 +62,6 @@ MonoBehaviour:
     - H
     - H
     bondType: Covalent
-    prefab: {fileID: 0}
   - name: Hydrogen Cyanide
     formula: HCN
     elements:
@@ -76,4 +69,90 @@ MonoBehaviour:
     - C
     - N
     bondType: Triple Covalent
-    prefab: {fileID: 0}
+  - name: Nitric Oxide
+    formula: NO
+    elements:
+    - N
+    - O
+    bondType: Covalent
+  - name: Hydroxyl Radical
+    formula: OH
+    elements:
+    - O
+    - H
+    bondType: Covalent
+  - name: Carbon Monoxide
+    formula: CO
+    elements:
+    - C
+    - O
+    bondType: Triple Covalent
+  - name: Diazene
+    formula: N2H2
+    elements:
+    - N
+    - N
+    - H
+    - H
+    bondType: Double Covalent
+  - name: Hydrazine
+    formula: N2H4
+    elements:
+    - N
+    - N
+    - H
+    - H
+    - H
+    - H
+    bondType: Covalent
+  - name: Cyanogen
+    formula: C2N2
+    elements:
+    - C
+    - C
+    - N
+    - N
+    bondType: Triple Covalent
+  - name: Formaldehyde
+    formula: CH2O
+    elements:
+    - C
+    - H
+    - H
+    - 0
+    bondType: Double Covalent
+  - name: Methanol
+    formula: CH4O
+    elements:
+    - C
+    - H
+    - H
+    - H
+    - H
+    - 0
+    bondType: Covalent
+  - name: Urea
+    formula: CH4N2O
+    elements:
+    - C
+    - H
+    - H
+    - H
+    - H
+    - N
+    - N
+    - O
+    bondType: Covalent
+  - name: Glycine (simple)
+    formula: C2H5NO2
+    elements:
+    - C
+    - H
+    - H
+    - H
+    - H
+    - H
+    - N
+    - O
+    - O
+    bondType: Covalent
